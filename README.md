@@ -1,3 +1,5 @@
+# I updated the license for this project, that I conceived myself by hand, when AI was still in the realm of science fiction. I am hereby switching the license for this software to MITNC-1.0 (LicenseRef-MITNC-1.0), information and source: [https://github.com/the-shop/mitnc/](https://github.com/the-shop/mitnc/). Compliance to this license will be actively monitored and enforced and any violation will be prosecuted to the full extent allowed by Law. 
+
 # Bistatic interference radar fully based on the ESP32 DevKit onboard wifi radio.
 
 Do you really need to connect your ESP32 SoC to external movement detector sensors such as infrared PIR, ultrasonic or dedicated radar sensors, when the ESP32 itself can work as a passive radar *without any additional hardware* ?
